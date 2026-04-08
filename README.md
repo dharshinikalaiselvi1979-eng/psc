@@ -33,3 +33,4 @@ This repository contains two implementations of the same task manager app, built
 ## Video
 
 A 2-3 minute video demonstrating both apps running live and explaining the observations is available (placeholder - would be uploaded to repository or linked).
+this is my project
